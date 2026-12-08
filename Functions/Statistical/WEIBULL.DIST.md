@@ -17,8 +17,8 @@ related:
   - WEIBULL
 level: 4
 source:
-  - https://support.google.com/docs/table/25273
   - https://support.microsoft.com/en-us/excel/functions/weibull-dist-function
+  - https://support.google.com/docs/answer/3094116
 date-created: 2025-08-17
 date-revised: 2026-11-22
 aliases:
@@ -222,4 +222,4 @@ A lighting supplier tests bulbs that follow a shape of 1 and a scale of 40 hours
 ## Official Documentation
 
 - [Microsoft Support: WEIBULL.DIST function](https://support.microsoft.com/en-us/excel/functions/weibull-dist-function)
-- [Google Docs Editors Help: WEIBULL](https://support.google.com/docs/table/25273)
+- [Google Docs Editors Help: WEIBULL](https://support.google.com/docs/answer/3094116)

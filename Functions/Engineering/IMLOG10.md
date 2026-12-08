@@ -16,8 +16,8 @@ related:
   - LOG10
 level: 5
 source:
-  - https://support.google.com/docs/table/25273
   - https://support.microsoft.com/en-us/excel/functions/imlog10-function
+  - https://support.google.com/docs/answer/9366497
 date-created: 2025-08-17
 date-revised: 2026-11-22
 aliases: []
@@ -202,4 +202,4 @@ A data logger stores two readings in `B2` and `B3`: 1000 and 10. The team wants 
 ## Official Documentation
 
 - [Microsoft Support: IMLOG10 function](https://support.microsoft.com/en-us/excel/functions/imlog10-function)
-- [Google Docs Editors Help: IMLOG10](https://support.google.com/docs/table/25273)
+- [Google Docs Editors Help: IMLOG10](https://support.google.com/docs/answer/9366497)

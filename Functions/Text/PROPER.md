@@ -17,8 +17,8 @@ related:
   - UPPER
 level: 1
 source:
+  - https://support.google.com/docs/table/25273
   - https://support.microsoft.com/en-us/excel/functions/proper-function
-  - https://support.google.com/docs/answer/3094133
 date-created: 2025-08-17
 date-revised: 2026-11-22
 aliases:
@@ -223,4 +223,4 @@ A finance team uses department titles in the form `FINANCE and ACCOUNTING` on re
 ## Official Documentation
 
 - [Microsoft Support: PROPER function](https://support.microsoft.com/en-us/excel/functions/proper-function)
-- [Google Docs Editors Help: PROPER](https://support.google.com/docs/answer/3094133)
+- [Google Docs Editors Help: PROPER](https://support.google.com/docs/table/25273)

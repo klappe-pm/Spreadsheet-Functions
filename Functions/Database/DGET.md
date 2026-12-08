@@ -19,8 +19,8 @@ related:
   - XLOOKUP
 level: 3
 source:
+  - https://support.google.com/docs/table/25273
   - https://support.microsoft.com/en-us/excel/functions/dget-function
-  - https://support.google.com/docs/answer/3094148
 date-created: 2025-08-17
 date-revised: 2026-11-22
 aliases:
@@ -244,4 +244,4 @@ A pottery shop keeps a price list in `A1:C5`. Each product appears once for each
 ## Official Documentation
 
 - [Microsoft Support: DGET function](https://support.microsoft.com/en-us/excel/functions/dget-function)
-- [Google Docs Editors Help: DGET](https://support.google.com/docs/answer/3094148)
+- [Google Docs Editors Help: DGET](https://support.google.com/docs/table/25273)

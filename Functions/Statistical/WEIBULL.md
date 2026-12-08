@@ -15,8 +15,8 @@ related:
   - WEIBULL.DIST
 level: 4
 source:
+  - https://support.google.com/docs/table/25273
   - https://support.microsoft.com/en-us/excel/functions/weibull-function
-  - https://support.google.com/docs/answer/3094116
 date-created: 2026-11-22
 date-revised: 2026-11-22
 aliases:
@@ -218,4 +218,4 @@ A lighting supplier uses the same Weibull model for a bulb, with alpha of 1.8 an
 ## Official Documentation
 
 - [Microsoft Support: WEIBULL function](https://support.microsoft.com/en-us/excel/functions/weibull-function)
-- [Google Docs Editors Help: WEIBULL](https://support.google.com/docs/answer/3094116)
+- [Google Docs Editors Help: WEIBULL](https://support.google.com/docs/table/25273)

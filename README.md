@@ -2,23 +2,29 @@
   <img src="assets/functions-terminal.svg" alt="functions terminal logo" width="900">
 </p>
 
+<h1 align="center">Spreadsheet Functions</h1>
+
 <p align="center">
   A searchable, category-first reference library for spreadsheet functions in Microsoft Excel and Google Sheets.
 </p>
 
 <p align="center">
-  <a href="#browse-the-library">Browse the Library</a> · <a href="#quick-start">Quick Start</a> · <a href="#frontmatter-schema">Frontmatter Schema</a> · <a href="#contributing">Contributing</a>
+  <a href="https://github.com/klappe-pm/Spreadsheet-Functions/blob/main/LICENSE"><img src="https://img.shields.io/github/license/klappe-pm/Spreadsheet-Functions?style=flat-square&color=5aa9ff&labelColor=162233&label=license" alt="MIT license"></a>
+  <a href="https://github.com/klappe-pm/Spreadsheet-Functions/commits/main"><img src="https://img.shields.io/github/last-commit/klappe-pm/Spreadsheet-Functions?style=flat-square&color=3ddc84&labelColor=162233&label=updated" alt="Last commit"></a>
+  <a href="https://github.com/klappe-pm/Spreadsheet-Functions/issues"><img src="https://img.shields.io/github/issues/klappe-pm/Spreadsheet-Functions?style=flat-square&color=3ddc84&labelColor=162233&label=issues" alt="Open issues"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/klappe-pm/Spreadsheet-Functions/blob/main/LICENSE"><img src="https://img.shields.io/github/license/klappe-pm/Spreadsheet-Functions?style=flat-square&color=4ef0b6&label=license" alt="MIT License"></a>
-  <a href="https://github.com/klappe-pm/Spreadsheet-Functions/commits/main"><img src="https://img.shields.io/github/last-commit/klappe-pm/Spreadsheet-Functions?style=flat-square&color=4ef0b6&label=updated" alt="Last commit"></a>
-  <a href="https://github.com/klappe-pm/Spreadsheet-Functions/issues"><img src="https://img.shields.io/github/issues/klappe-pm/Spreadsheet-Functions?style=flat-square&color=4ef0b6&label=issues" alt="Open issues"></a>
+  <a href="#browse">Browse</a> · <a href="#whats-inside">What's Inside</a> · <a href="#how-its-built">How It's Built</a> · <a href="#contributing">Contributing</a> · <a href="#license">License</a>
 </p>
 
-## Built for the Cell You Are In
+---
+
+A spreadsheet function is easy to misremember, and Excel and Google Sheets do not always agree on the details.
 
 Each function has one page, filed under its official category: the Microsoft Excel category for functions Excel supports, or the Google Sheets category for functions only Sheets supports. Every page follows the same layout: description, syntax and parameters, worked examples, story problems, use cases, common errors, platform differences, tips, related functions and links to the official Microsoft and Google documentation.
+
+## What's Inside
 
 ```text
 Functions/Lookup & Reference/XLOOKUP.md
@@ -26,15 +32,18 @@ Functions/Lookup & Reference/XLOOKUP.md
 =XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])
 ```
 
-## Quick Start
-
-1. Pick a category in the navigation tree below.
-2. Open the function page you need.
-3. Copy the syntax, work through an example, then try the story problems.
+- One page per function, verified against the official Microsoft and Google documentation.
+- Story problems: short original business scenarios with data, a task, a solution formula and the answer.
+- Legacy compatibility functions (such as NORMDIST and STDEV) marked with their modern replacements.
+- An image guide for every page in [Images](Images), describing where each planned illustration goes and what it shows.
+- Mermaid relationship diagrams in [Diagrams](Diagrams/README.md).
+- A [change log](CHANGELOG.md) of the library's revisions.
 
 Each page states whether the function runs in Excel, Google Sheets or both. Where the two platforms behave differently, the Platform Differences table says how.
 
-## Browse the Library
+## Browse
+
+Pick a category in the navigation tree, open the function page you need, copy the syntax, work through an example and then try the story problems.
 
 **576 function pages** in **14 categories**.
 
@@ -73,16 +82,7 @@ Functions/
 | [Google Sheets](Functions/Google-specific) | [QUERY](Functions/Google-specific/QUERY.md), [ARRAYFORMULA](Functions/Google-specific/ARRAYFORMULA.md), [GOOGLEFINANCE](Functions/Google-specific/GOOGLEFINANCE.md), [AI](Functions/Google-specific/AI.md) |
 | [Web](Functions/Web) | [IMPORTRANGE](Functions/Web/IMPORTRANGE.md), [IMPORTXML](Functions/Web/IMPORTXML.md), [WEBSERVICE](Functions/Web/WEBSERVICE.md) |
 
-## What You Will Find
-
-- One page per function, verified against the official Microsoft and Google documentation.
-- Story problems: short original business scenarios with data, a task, a solution formula and the answer.
-- Legacy compatibility functions (such as NORMDIST and STDEV) marked with their modern replacements.
-- An image guide for every page in [Images](Images), describing where each planned illustration goes and what it shows.
-- Mermaid relationship diagrams in [Diagrams](Diagrams/README.md).
-- A [change log](CHANGELOG.md) of the library's revisions.
-
-## Frontmatter Schema
+## How It's Built
 
 Every function page opens with the same YAML keys, in this order. The [template](TEMPLATE.md) shows the full page layout.
 

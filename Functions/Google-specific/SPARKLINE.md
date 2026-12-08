@@ -3,7 +3,7 @@ domain: Spreadsheet Functions
 category: Google-specific
 subcategory: Chart Display
 purpose:
-  - Data Visualization
+  - Special Functions
 use-case:
   - Monthly Sales Trend
   - Project Progress Tracking
